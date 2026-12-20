@@ -106,7 +106,7 @@ npm run dev
 
 Open the local URL shown by Vite. In development, Vite proxies `/notes` requests to `http://localhost:8080`, so the backend should be running on port 8080.
 
-## 🧪 Testing
+##  Testing
 
 -  Create a new note and verify that it is saved.
 -  Retrieve all notes from the database.
@@ -120,7 +120,7 @@ Open the local URL shown by Vite. In development, Vite proxies `/notes` requests
 
 **Testing tools:** Postman, browser-based testing.
 
-## 🤖 AI-Assisted Development – Code0
+##  AI-Assisted Development – Code0
 
 Code0 VS Code Extension was selected as the AI development assistant for this project.
 
