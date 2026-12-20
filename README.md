@@ -12,6 +12,20 @@ Little Notes is a personal note-taking app for capturing and organizing thoughts
 - View note counts, loading and empty states, save feedback, and error messages
 - Responsive layout for desktop and smaller screens
 
+## Screenshots
+
+### Editing a note
+
+![Little Notes showing a saved note in the editor](docs/screenshots/Screenshot%202026-12-20%20at%202.41.35%E2%80%AFPM.png)
+
+### Starting a new note
+
+![Little Notes showing the new note editor](docs/screenshots/Screenshot%202026-12-20%20at%202.41.48%E2%80%AFPM.png)
+
+### Delete confirmation
+
+![Little Notes delete confirmation dialog](docs/screenshots/Screenshot%202026-12-20%20at%202.42.04%E2%80%AFPM.png)
+
 ## Tech stack
 
 - **Frontend:** React, React DOM, Vite, Lucide React, CSS
